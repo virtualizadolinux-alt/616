@@ -1,0 +1,31 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/frontend/package.json b/frontend/package.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..82e0d9624531806ab4f69736ceb6da4a1ddfb0a1
+--- /dev/null
++++ b/frontend/package.json
+@@ -0,0 +1,21 @@
++{
++  "name": "frontend",
++  "version": "1.0.0",
++  "private": true,
++  "scripts": {
++    "dev": "next dev",
++    "build": "next build",
++    "start": "next start"
++  },
++  "dependencies": {
++    "next": "^13.4.0",
++    "react": "^18.2.0",
++    "react-dom": "^18.2.0"
++  },
++  "devDependencies": {
++    "@types/node": "^20.0.0",
++    "@types/react": "^18.0.28",
++    "@types/react-dom": "^18.0.11",
++    "typescript": "^5.1.0"
++  }
++}
+ 
+EOF
+)

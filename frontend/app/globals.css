@@ -1,0 +1,40 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/frontend/app/globals.css b/frontend/app/globals.css
+new file mode 100644
+index 0000000000000000000000000000000000000000..1092650244f6004c6aada91f77ab75832141a4e8
+--- /dev/null
++++ b/frontend/app/globals.css
+@@ -0,0 +1,30 @@
++:root {
++  color-scheme: light;
++  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
++}
++
++body {
++  margin: 0;
++  background-color: #f8fafc;
++}
++
++a {
++  color: inherit;
++  text-decoration: none;
++}
++
++table {
++  border-collapse: collapse;
++  width: 100%;
++}
++
++th,
++td {
++  border: 1px solid #cbd5f5;
++  padding: 0.75rem;
++  text-align: left;
++}
++
++th {
++  background-color: #e2e8f0;
++}
+ 
+EOF
+)

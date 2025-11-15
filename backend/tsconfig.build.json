@@ -1,0 +1,17 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/backend/tsconfig.build.json b/backend/tsconfig.build.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..f45f952a28e0b44037d676a0af64f88c02d633b7
+--- /dev/null
++++ b/backend/tsconfig.build.json
+@@ -0,0 +1,7 @@
++{
++  "extends": "./tsconfig.json",
++  "compilerOptions": {
++    "outDir": "./dist"
++  },
++  "exclude": ["test", "**/*.spec.ts", "node_modules"]
++}
+ 
+EOF
+)
